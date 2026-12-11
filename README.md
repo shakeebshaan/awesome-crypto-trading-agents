@@ -92,6 +92,7 @@ Trading bots powered by autonomous AI agents — multi-step reasoning, tool use,
 
 New category for 2026 — agents that combine LLMs with market data and order execution.
 
+- **[krn-gill/slay-predict-agent-kit](https://github.com/krn-gill/slay-predict-agent-kit)** — MIT agent kit (SKILL.md, MCP client configs, Python examples) for searching, quoting and trading Polymarket and Hyperliquid HIP-4 prediction markets from Claude Code, Cursor or Codex via Slay Money's API and remote MCP server, with $1,000 of practice money for bots.
 - **[shakeebshaan/claude-code-quant-skills](https://github.com/shakeebshaan/claude-code-quant-skills)** — Claude Code skills tuned for quant research, backtesting, strategy analysis.
 - **[anthropics/anthropic-cookbook](https://github.com/anthropics/anthropic-cookbook)** — Claude API patterns including tool-use for finance workflows.
 
