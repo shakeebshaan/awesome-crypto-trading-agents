@@ -76,6 +76,7 @@ Trading bots powered by autonomous AI agents — multi-step reasoning, tool use,
 
 - **[ccxt/ccxt](https://github.com/ccxt/ccxt)** — Unified order execution across 100+ exchanges.
 - **[Hummingbot Gateway](https://github.com/hummingbot/gateway)** — DEX protocol gateway.
+- **[satohubai/sato-agent](https://github.com/satohubai/sato-agent)** - Turns an agent into an onchain agent with token swaps and opt-in Hyperliquid perps inside owner-set limits.
 
 ## Risk & Hedging
 
