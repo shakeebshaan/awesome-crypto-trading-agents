@@ -79,12 +79,14 @@ Trading bots powered by autonomous AI agents — multi-step reasoning, tool use,
 
 ## Risk & Hedging
 
+- **[cezzv0816-max/atlas-risk-guard](https://github.com/cezzv0816-max/atlas-risk-guard)** — Zero-dependency Fail-Closed pre-trade risk firewall, transparent MCP proxy, and Claude Code PreToolUse hook for AI trading agents (MIT).
 - **[microprediction/precise](https://github.com/microprediction/precise)** — Covariance-based portfolio tooling.
 - **[quantopian/pyfolio](https://github.com/quantopian/pyfolio)** — Performance & risk analytics.
 - **[shakeebshaan/btc-hedge-lab](https://github.com/shakeebshaan/btc-hedge-lab)** — Educational hedging strategies for BTC (active research).
 
 ## Monitoring & Observability
 
+- **[cezzv0816-max/atlas-risk-cockpit](https://github.com/cezzv0816-max/atlas-risk-cockpit)** — Self-hosted local trading safety harness HUD, desktop app, and 197KB native Android Kill Switch for pre-trade risk monitoring (MIT).
 - **[grafana/grafana](https://github.com/grafana/grafana)** — Dashboards for PnL / metrics.
 - **[prometheus/prometheus](https://github.com/prometheus/prometheus)** — Time-series metrics store.
 
